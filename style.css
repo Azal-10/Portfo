@@ -53,6 +53,24 @@ body {
     box-shadow: 0 10px 20px rgba(253, 184, 44, 0.3);
 }
 
+.hero-actions {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-text-light);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: none;
+    border-color: #fff;
+}
+
 /* Header */
 header {
     background-color: var(--color-primary);
@@ -175,6 +193,110 @@ nav {
     max-width: 100%;
     height: auto;
     filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+/* About Section */
+.about {
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-text h2 {
+    font-size: 2.6rem;
+    color: var(--color-primary);
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--color-secondary);
+}
+
+.stat-label {
+    color: #777;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+/* Experience / Timeline Section */
+.experience {
+    padding: 100px 0;
+    background-color: #F4F7F4;
+}
+
+.timeline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.timeline-title {
+    font-size: 1.4rem;
+    color: var(--color-primary);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.timeline-item {
+    background: #fff;
+    border-left: 4px solid var(--color-secondary);
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+
+.timeline-date {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.timeline-item h4 {
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
 }
 
 /* Projects Section */
@@ -460,7 +582,18 @@ footer {
         gap: 20px;
     }
 
+    .timeline-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
 
+    .about-text p {
+        text-align: left;
+    }
+
+    .contact-methods {
+        flex-direction: column;
+    }
 }
 /* Project Social Links */
 .project-links {
