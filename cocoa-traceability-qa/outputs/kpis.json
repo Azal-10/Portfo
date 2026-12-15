@@ -1,0 +1,21 @@
+{
+  "farmers": 600,
+  "plots": 919,
+  "mapped_area_ha": 1759.1998089573199,
+  "mapping_coverage": 0.9916666666666667,
+  "polygon_first_pass_valid": 0.9252782193958664,
+  "census_completeness": 0.975,
+  "plots_compliant": 0.9085963003264418,
+  "farmers_ready": 0.8033333333333333,
+  "sap_received_t": 973.9493,
+  "traced_t": 881.8453000000001,
+  "compliant_t": 648.6635,
+  "compliant_share_of_received": 0.6660136210375632,
+  "at_risk_t": 16.0063,
+  "to_fix_t": 217.1755,
+  "untraced_t": 96.7762,
+  "anomalies": 178,
+  "anomalies_critical": 51,
+  "anomalies_major": 101,
+  "anomalies_minor": 26
+}

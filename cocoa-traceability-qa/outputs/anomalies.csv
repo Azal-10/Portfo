@@ -1,0 +1,179 @@
+﻿entity_type,entity_id,check,label,severity,family,detail,farmer_id,village,coop_id,provider,region
+plot,CM-P-00131-1,swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,"lu : lat 9.5907, lon 4.4812 (corrigé pour la suite des contrôles)",CM-F-00131,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00306-1,swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,"lu : lat 11.1427, lon 4.5596 (corrigé pour la suite des contrôles)",CM-F-00306,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00402-2,swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,"lu : lat 9.4125, lon 4.5991 (corrigé pour la suite des contrôles)",CM-F-00402,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00414-1,swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,"lu : lat 9.3539, lon 5.7835 (corrigé pour la suite des contrôles)",CM-F-00414,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00490-1,swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,"lu : lat 9.4371, lon 4.5919 (corrigé pour la suite des contrôles)",CM-F-00490,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00050-3,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 4.59217, lon 9.45934",CM-F-00050,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00053-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-90002-1,CM-F-00053,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00054-2,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00494-1,CM-F-00054,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00059-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 5.72184, lon 9.31228",CM-F-00059,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00065-2,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-90001-1,CM-F-00065,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00073-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00441-1,CM-F-00073,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00118-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-90000-1,CM-F-00118,Obala,COOP02,Prestataire A,Centre
+plot,CM-P-00152-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,6.80 ha déclarés,CM-F-00152,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00183-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 3.56500, lon 11.51200",CM-F-00183,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00233-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,5.83 ha déclarés,CM-F-00233,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00244-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 4.67979, lon 9.46946",CM-F-00244,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00262-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 3.81000, lon 12.22600",CM-F-00262,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00275-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,5.32 ha déclarés,CM-F-00275,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00284-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00492-3,CM-F-00284,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00291-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 4.45800, lon 9.58859",CM-F-00291,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00365-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 4.55506, lon 11.12564",CM-F-00365,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00380-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,8.65 ha déclarés,CM-F-00380,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00412-2,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 4.66573, lon 9.47511",CM-F-00412,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00423-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,4.34 ha déclarés,CM-F-00423,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00441-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00073-1,CM-F-00441,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00464-1,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 3.99738, lon 13.19111",CM-F-00464,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00492-3,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00284-1,CM-F-00492,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00494-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00054-2,CM-F-00494,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00496-2,self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,"des côtés se croisent près de lat 3.95209, lon 13.22700",CM-F-00496,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00499-2,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00531-1,CM-F-00499,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00531-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00499-2,CM-F-00531,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00585-1,large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,4.34 ha déclarés,CM-F-00585,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-90000-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00118-1,CM-F-90000,,,Prestataire A,
+plot,CM-P-90001-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00065-2,CM-F-90001,,,Prestataire A,
+plot,CM-P-90002-1,duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,identique à CM-P-00053-1,CM-F-90002,,,Prestataire A,
+plot,CM-P-90000-1,unknown_farmer,Parcelle rattachée à un planteur inconnu,critique,Recensement,CM-F-90000 absent du recensement,CM-F-90000,,,Prestataire A,
+plot,CM-P-90001-1,unknown_farmer,Parcelle rattachée à un planteur inconnu,critique,Recensement,CM-F-90001 absent du recensement,CM-F-90001,,,Prestataire A,
+plot,CM-P-90002-1,unknown_farmer,Parcelle rattachée à un planteur inconnu,critique,Recensement,CM-F-90002 absent du recensement,CM-F-90002,,,Prestataire A,
+plot,CM-P-00018-2,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-MBA-2, détectée le 2022-01-20",CM-F-00018,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00117-1,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-KUM-1, détectée le 2023-02-06",CM-F-00117,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00146-1,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 2,CM-F-00146,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00206-3,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 2,CM-F-00206,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00312-3,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-BOK-1, détectée le 2024-03-24",CM-F-00312,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00324-2,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 2,CM-F-00324,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00324-2,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-KUM-2, détectée le 2023-04-22",CM-F-00324,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00425-1,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-BOK-2, détectée le 2023-07-09",CM-F-00425,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00435-2,forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,"ALR-KUM-3, détectée le 2023-02-12",CM-F-00435,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00467-1,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 1,CM-F-00467,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00491-1,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 2,CM-F-00491,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00526-1,protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,Aire protégée fictive 2,CM-F-00526,Kumba,COOP04,Prestataire C,Sud-Ouest
+vendor,200099,sap_vendor_unmapped,Fournisseur SAP sans correspondance traçabilité,critique,Volumes & SAP,"NEGOCIANT INDEPENDANT (FICTIF) : 76.9 t reçues, 12 lots sans origine tracée",,,,,
+plot,CM-P-00049-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00049,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00103-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00103,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00148-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00148,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00165-1,far_from_village,Parcelle trop loin du village déclaré,majeure,Géolocalisation,39.6 km de Kumba,CM-F-00165,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00180-2,far_from_village,Parcelle trop loin du village déclaré,majeure,Géolocalisation,33.7 km de Ebolowa,CM-F-00180,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00183-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00183,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00199-2,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00199,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00262-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00262,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00291-2,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00291,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00320-3,far_from_village,Parcelle trop loin du village déclaré,majeure,Géolocalisation,37.7 km de Bokito,CM-F-00320,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00387-1,far_from_village,Parcelle trop loin du village déclaré,majeure,Géolocalisation,27.5 km de Bokito,CM-F-00387,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00535-1,low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,3 décimales,CM-F-00535,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00032-2,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00032,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00032-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.69 ha / mesurée 0.17 ha,CM-F-00032,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00036-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.30 ha / mesurée 0.69 ha,CM-F-00036,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00046-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"70% de recouvrement avec CM-P-00364-2 (CM-F-00364), 1.59 ha",CM-F-00046,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00059-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.67 ha / mesurée 0.93 ha,CM-F-00059,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00065-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"69% de recouvrement avec CM-P-00132-1 (CM-F-00132), 0.49 ha",CM-F-00065,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00073-3,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.40 ha / mesurée 0.60 ha,CM-F-00073,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00082-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 10.26 ha / mesurée 4.34 ha,CM-F-00082,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00083-2,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"71% de recouvrement avec CM-P-00258-1 (CM-F-00258), 0.47 ha",CM-F-00083,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00087-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"72% de recouvrement avec CM-P-00598-1 (CM-F-00598), 3.62 ha",CM-F-00087,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00096-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.33 ha / mesurée 1.03 ha,CM-F-00096,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00132-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"69% de recouvrement avec CM-P-00065-1 (CM-F-00065), 0.49 ha",CM-F-00132,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00148-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.04 ha / mesurée 1.84 ha,CM-F-00148,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00157-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.90 ha / mesurée 1.94 ha,CM-F-00157,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00180-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 9.25 ha / mesurée 4.50 ha,CM-F-00180,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00183-1,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00183,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00188-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.55 ha / mesurée 1.14 ha,CM-F-00188,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00199-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 2.14 ha / mesurée 3.07 ha,CM-F-00199,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00208-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 4.48 ha / mesurée 1.81 ha,CM-F-00208,Mbalmayo,COOP01,Prestataire A,Centre
+plot,CM-P-00244-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.77 ha / mesurée 0.40 ha,CM-F-00244,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00258-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"71% de recouvrement avec CM-P-00083-2 (CM-F-00083), 0.47 ha",CM-F-00258,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00262-1,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00262,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00282-1,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00282,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00282-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.55 ha / mesurée 0.38 ha,CM-F-00282,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00291-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.70 ha / mesurée 0.46 ha,CM-F-00291,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00298-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.35 ha / mesurée 1.10 ha,CM-F-00298,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00331-2,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"71% de recouvrement avec CM-P-00527-1 (CM-F-00527), 0.41 ha",CM-F-00331,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00364-2,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"70% de recouvrement avec CM-P-00046-1 (CM-F-00046), 1.59 ha",CM-F-00364,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00365-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.94 ha / mesurée 0.63 ha,CM-F-00365,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00371-2,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"70% de recouvrement avec CM-P-00598-3 (CM-F-00598), 4.27 ha",CM-F-00371,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00404-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.87 ha / mesurée 2.29 ha,CM-F-00404,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00412-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.65 ha / mesurée 0.91 ha,CM-F-00412,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00416-3,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 2.58 ha / mesurée 5.66 ha,CM-F-00416,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00431-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 4.07 ha / mesurée 1.68 ha,CM-F-00431,Obala,COOP02,Prestataire A,Centre
+plot,CM-P-00434-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.27 ha / mesurée 0.69 ha,CM-F-00434,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00451-1,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00451,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00451-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.97 ha / mesurée 0.21 ha,CM-F-00451,Bokito,COOP02,Prestataire A,Centre
+plot,CM-P-00464-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 2.11 ha / mesurée 1.34 ha,CM-F-00464,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00486-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 2.66 ha / mesurée 1.51 ha,CM-F-00486,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00496-2,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 1.14 ha / mesurée 0.64 ha,CM-F-00496,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00508-1,too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,3 sommets,CM-F-00508,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00508-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 0.99 ha / mesurée 0.15 ha,CM-F-00508,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00518-1,area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,déclarée 6.49 ha / mesurée 2.90 ha,CM-F-00518,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00527-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"71% de recouvrement avec CM-P-00331-2 (CM-F-00331), 0.41 ha",CM-F-00527,Abong-Mbang,COOP06,Prestataire B,Est
+plot,CM-P-00598-1,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"72% de recouvrement avec CM-P-00087-1 (CM-F-00087), 3.62 ha",CM-F-00598,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00598-3,overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,"70% de recouvrement avec CM-P-00371-2 (CM-F-00371), 4.27 ha",CM-F-00598,Sangmélima,COOP03,Prestataire B,Sud
+farmer,CM-F-00030,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00124,CM-F-00030,Sangmélima,COOP03,Prestataire B,Sud
+farmer,CM-F-00057,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, birth_year",CM-F-00057,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00064,missing_fields,Champs obligatoires manquants,majeure,Recensement,birth_year,CM-F-00064,Ebolowa,COOP03,Prestataire B,Sud
+farmer,CM-F-00070,minor_age,Âge < 18 ans : à vérifier (risque travail des enfants),majeure,Recensement,né en 2011.0,CM-F-00070,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00107,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, birth_year",CM-F-00107,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00115,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, phone",CM-F-00115,Ebolowa,COOP03,Prestataire B,Sud
+farmer,CM-F-00121,farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,,CM-F-00121,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00124,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00030,CM-F-00124,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00127,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00164,CM-F-00127,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00164,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00127,CM-F-00164,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00201,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00592,CM-F-00201,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00202,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00244,CM-F-00202,Ebolowa,COOP03,Prestataire B,Sud
+farmer,CM-F-00217,missing_fields,Champs obligatoires manquants,majeure,Recensement,phone,CM-F-00217,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00244,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00202,CM-F-00244,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00245,minor_age,Âge < 18 ans : à vérifier (risque travail des enfants),majeure,Recensement,né en 2011.0,CM-F-00245,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00247,minor_age,Âge < 18 ans : à vérifier (risque travail des enfants),majeure,Recensement,né en 2009.0,CM-F-00247,Akonolinga,COOP01,Prestataire A,Centre
+farmer,CM-F-00259,missing_fields,Champs obligatoires manquants,majeure,Recensement,phone,CM-F-00259,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00321,missing_fields,Champs obligatoires manquants,majeure,Recensement,phone,CM-F-00321,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00327,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, phone",CM-F-00327,Sangmélima,COOP03,Prestataire B,Sud
+farmer,CM-F-00330,farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,,CM-F-00330,Mbanga,COOP04,Prestataire C,Littoral
+farmer,CM-F-00333,missing_fields,Champs obligatoires manquants,majeure,Recensement,gender,CM-F-00333,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00335,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00571,CM-F-00335,Abong-Mbang,COOP06,Prestataire B,Est
+farmer,CM-F-00336,farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,,CM-F-00336,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00360,missing_fields,Champs obligatoires manquants,majeure,Recensement,gender,CM-F-00360,Abong-Mbang,COOP06,Prestataire B,Est
+farmer,CM-F-00362,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, phone",CM-F-00362,Akonolinga,COOP01,Prestataire A,Centre
+farmer,CM-F-00410,farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,,CM-F-00410,Abong-Mbang,COOP06,Prestataire B,Est
+farmer,CM-F-00450,missing_fields,Champs obligatoires manquants,majeure,Recensement,"birth_year, phone",CM-F-00450,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00514,missing_fields,Champs obligatoires manquants,majeure,Recensement,gender,CM-F-00514,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00551,missing_fields,Champs obligatoires manquants,majeure,Recensement,"birth_year, phone",CM-F-00551,Akonolinga,COOP01,Prestataire A,Centre
+farmer,CM-F-00571,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00335,CM-F-00571,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00579,farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,,CM-F-00579,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00589,missing_fields,Champs obligatoires manquants,majeure,Recensement,"gender, phone",CM-F-00589,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00592,duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,même pièce d'identité que CM-F-00201,CM-F-00592,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00183,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"2,875 kg pour 1.57 ha = 1,831 kg/ha",CM-F-00183,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00186,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"14,507 kg pour 9.01 ha = 1,610 kg/ha",CM-F-00186,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00252,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"5,237 kg pour 3.27 ha = 1,601 kg/ha",CM-F-00252,Ebolowa,COOP03,Prestataire B,Sud
+farmer,CM-F-00280,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"5,228 kg pour 2.54 ha = 2,062 kg/ha",CM-F-00280,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00288,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"3,400 kg pour 1.43 ha = 2,379 kg/ha",CM-F-00288,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00359,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"3,517 kg pour 2.18 ha = 1,610 kg/ha",CM-F-00359,Abong-Mbang,COOP06,Prestataire B,Est
+farmer,CM-F-00462,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"1,957 kg pour 0.89 ha = 2,197 kg/ha",CM-F-00462,Obala,COOP02,Prestataire A,Centre
+farmer,CM-F-00468,implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,"4,959 kg pour 2.72 ha = 1,823 kg/ha",CM-F-00468,Akonolinga,COOP01,Prestataire A,Centre
+coop,COOP04,sap_volume_gap,Écart entre volumes reçus (SAP) et volumes tracés (> 2 %),majeure,Volumes & SAP,+12.0% soit 19.8 t non tracés (reçus sans origine documentée),,,COOP04,,
+coop,COOP06,sap_volume_gap,Écart entre volumes reçus (SAP) et volumes tracés (> 2 %),majeure,Volumes & SAP,-7.0% soit 4.6 t tracés mais non reçus,,,COOP06,,
+plot,CM-P-00050-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 16 m,CM-F-00050,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00112-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 20 m,CM-F-00112,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00252-2,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 27 m,CM-F-00252,Ebolowa,COOP03,Prestataire B,Sud
+plot,CM-P-00338-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 22 m,CM-F-00338,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00486-2,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 29 m,CM-F-00486,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00548-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 18 m,CM-F-00548,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00569-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 17 m,CM-F-00569,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00597-1,low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,précision annoncée 16 m,CM-F-00597,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00206-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00206,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00220-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00220,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00283-2,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00283,Mbanga,COOP04,Prestataire C,Littoral
+plot,CM-P-00328-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00328,Kumba,COOP04,Prestataire C,Sud-Ouest
+plot,CM-P-00351-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00351,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00392-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00392,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00421-2,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00421,Akonolinga,COOP01,Prestataire A,Centre
+plot,CM-P-00434-2,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00434,Mamfe,COOP05,Prestataire C,Sud-Ouest
+plot,CM-P-00457-1,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00457,Sangmélima,COOP03,Prestataire B,Sud
+plot,CM-P-00549-2,unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,premier ≠ dernier sommet,CM-F-00549,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00203,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,655-12-34,CM-F-00203,Bokito,COOP02,Prestataire A,Centre
+farmer,CM-F-00266,implausible_age,Âge > 100 ans : saisie à vérifier,mineure,Recensement,né en 1910.0,CM-F-00266,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00275,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,+237245678901,CM-F-00275,Abong-Mbang,COOP06,Prestataire B,Est
+farmer,CM-F-00347,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,+23765512,CM-F-00347,Ebolowa,COOP03,Prestataire B,Sud
+farmer,CM-F-00375,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,655-12-34,CM-F-00375,Mbalmayo,COOP01,Prestataire A,Centre
+farmer,CM-F-00414,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,+23765512,CM-F-00414,Mamfe,COOP05,Prestataire C,Sud-Ouest
+farmer,CM-F-00510,implausible_age,Âge > 100 ans : saisie à vérifier,mineure,Recensement,né en 1906.0,CM-F-00510,Kumba,COOP04,Prestataire C,Sud-Ouest
+farmer,CM-F-00598,invalid_phone,Numéro de téléphone invalide,mineure,Recensement,655-12-34,CM-F-00598,Sangmélima,COOP03,Prestataire B,Sud

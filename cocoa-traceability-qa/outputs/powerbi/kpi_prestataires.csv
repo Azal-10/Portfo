@@ -1,0 +1,4 @@
+﻿provider,plots,compliant,blocking_anomalies,anomalies_per_100_plots,main_issue
+Prestataire A,370,0.9459459459459459,32,8.64864864864865,Parcelle cartographiée en double
+Prestataire B,297,0.9225589225589226,26,8.754208754208754,Surface déclarée ≠ surface mesurée (> 30 %)
+Prestataire C,252,0.8373015873015873,50,19.841269841269842,Surface déclarée ≠ surface mesurée (> 30 %)

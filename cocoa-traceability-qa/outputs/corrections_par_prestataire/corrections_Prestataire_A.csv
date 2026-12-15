@@ -1,0 +1,36 @@
+﻿severity,label,detail,entity_id,farmer_id,village,coop_id
+critique,Latitude et longitude inversées,"lu : lat 11.1427, lon 4.5596 (corrigé pour la suite des contrôles)",CM-P-00306-1,CM-F-00306,Bokito,COOP02
+critique,Parcelle cartographiée en double,identique à CM-P-90002-1,CM-P-00053-1,CM-F-00053,Bokito,COOP02
+critique,Parcelle cartographiée en double,identique à CM-P-90001-1,CM-P-00065-2,CM-F-00065,Mbalmayo,COOP01
+critique,Parcelle cartographiée en double,identique à CM-P-90000-1,CM-P-00118-1,CM-F-00118,Obala,COOP02
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 3.56500, lon 11.51200",CM-P-00183-1,CM-F-00183,Mbalmayo,COOP01
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 3.81000, lon 12.22600",CM-P-00262-1,CM-F-00262,Akonolinga,COOP01
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 4.55506, lon 11.12564",CM-P-00365-1,CM-F-00365,Bokito,COOP02
+critique,Parcelle cartographiée en double,identique à CM-P-00118-1,CM-P-90000-1,CM-F-90000,,
+critique,Parcelle cartographiée en double,identique à CM-P-00065-2,CM-P-90001-1,CM-F-90001,,
+critique,Parcelle cartographiée en double,identique à CM-P-00053-1,CM-P-90002-1,CM-F-90002,,
+critique,Parcelle rattachée à un planteur inconnu,CM-F-90000 absent du recensement,CM-P-90000-1,CM-F-90000,,
+critique,Parcelle rattachée à un planteur inconnu,CM-F-90001 absent du recensement,CM-P-90001-1,CM-F-90001,,
+critique,Parcelle rattachée à un planteur inconnu,CM-F-90002 absent du recensement,CM-P-90002-1,CM-F-90002,,
+critique,Déforestation détectée après le 31/12/2020,"ALR-BOK-1, détectée le 2024-03-24",CM-P-00312-3,CM-F-00312,Bokito,COOP02
+critique,Déforestation détectée après le 31/12/2020,"ALR-BOK-2, détectée le 2023-07-09",CM-P-00425-1,CM-F-00425,Bokito,COOP02
+critique,Parcelle dans une aire protégée,Aire protégée fictive 1,CM-P-00467-1,CM-F-00467,Mbalmayo,COOP01
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00183-1,CM-F-00183,Mbalmayo,COOP01
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00262-1,CM-F-00262,Akonolinga,COOP01
+majeure,Parcelle trop loin du village déclaré,37.7 km de Bokito,CM-P-00320-3,CM-F-00320,Bokito,COOP02
+majeure,Parcelle trop loin du village déclaré,27.5 km de Bokito,CM-P-00387-1,CM-F-00387,Bokito,COOP02
+majeure,Chevauchement avec la parcelle d'un autre planteur,"69% de recouvrement avec CM-P-00132-1 (CM-F-00132), 0.49 ha",CM-P-00065-1,CM-F-00065,Mbalmayo,COOP01
+majeure,Chevauchement avec la parcelle d'un autre planteur,"71% de recouvrement avec CM-P-00258-1 (CM-F-00258), 0.47 ha",CM-P-00083-2,CM-F-00083,Akonolinga,COOP01
+majeure,Chevauchement avec la parcelle d'un autre planteur,"69% de recouvrement avec CM-P-00065-1 (CM-F-00065), 0.49 ha",CM-P-00132-1,CM-F-00132,Mbalmayo,COOP01
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00183-1,CM-F-00183,Mbalmayo,COOP01
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 4.48 ha / mesurée 1.81 ha,CM-P-00208-2,CM-F-00208,Mbalmayo,COOP01
+majeure,Chevauchement avec la parcelle d'un autre planteur,"71% de recouvrement avec CM-P-00083-2 (CM-F-00083), 0.47 ha",CM-P-00258-1,CM-F-00258,Akonolinga,COOP01
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00262-1,CM-F-00262,Akonolinga,COOP01
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.35 ha / mesurée 1.10 ha,CM-P-00298-1,CM-F-00298,Bokito,COOP02
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.94 ha / mesurée 0.63 ha,CM-P-00365-1,CM-F-00365,Bokito,COOP02
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 4.07 ha / mesurée 1.68 ha,CM-P-00431-1,CM-F-00431,Obala,COOP02
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00451-1,CM-F-00451,Bokito,COOP02
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.97 ha / mesurée 0.21 ha,CM-P-00451-1,CM-F-00451,Bokito,COOP02
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 17 m,CM-P-00569-1,CM-F-00569,Akonolinga,COOP01
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00392-1,CM-F-00392,Akonolinga,COOP01
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00421-2,CM-F-00421,Akonolinga,COOP01

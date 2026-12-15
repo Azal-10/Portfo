@@ -1,0 +1,31 @@
+﻿severity,label,detail,entity_id,farmer_id,village,coop_id
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,6.80 ha déclarés,CM-P-00152-1,CM-F-00152,Ebolowa,COOP03
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,5.83 ha déclarés,CM-P-00233-1,CM-F-00233,Ebolowa,COOP03
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,5.32 ha déclarés,CM-P-00275-1,CM-F-00275,Abong-Mbang,COOP06
+critique,Parcelle cartographiée en double,identique à CM-P-00492-3,CM-P-00284-1,CM-F-00284,Ebolowa,COOP03
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 3.99738, lon 13.19111",CM-P-00464-1,CM-F-00464,Abong-Mbang,COOP06
+critique,Parcelle cartographiée en double,identique à CM-P-00284-1,CM-P-00492-3,CM-F-00492,Ebolowa,COOP03
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 3.95209, lon 13.22700",CM-P-00496-2,CM-F-00496,Abong-Mbang,COOP06
+critique,Parcelle cartographiée en double,identique à CM-P-00531-1,CM-P-00499-2,CM-F-00499,Ebolowa,COOP03
+critique,Parcelle cartographiée en double,identique à CM-P-00499-2,CM-P-00531-1,CM-F-00531,Ebolowa,COOP03
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00049-1,CM-F-00049,Ebolowa,COOP03
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00103-1,CM-F-00103,Ebolowa,COOP03
+majeure,Parcelle trop loin du village déclaré,33.7 km de Ebolowa,CM-P-00180-2,CM-F-00180,Ebolowa,COOP03
+majeure,Chevauchement avec la parcelle d'un autre planteur,"72% de recouvrement avec CM-P-00598-1 (CM-F-00598), 3.62 ha",CM-P-00087-1,CM-F-00087,Sangmélima,COOP03
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.90 ha / mesurée 1.94 ha,CM-P-00157-2,CM-F-00157,Ebolowa,COOP03
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 9.25 ha / mesurée 4.50 ha,CM-P-00180-1,CM-F-00180,Ebolowa,COOP03
+majeure,Chevauchement avec la parcelle d'un autre planteur,"71% de recouvrement avec CM-P-00527-1 (CM-F-00527), 0.41 ha",CM-P-00331-2,CM-F-00331,Abong-Mbang,COOP06
+majeure,Chevauchement avec la parcelle d'un autre planteur,"70% de recouvrement avec CM-P-00598-3 (CM-F-00598), 4.27 ha",CM-P-00371-2,CM-F-00371,Sangmélima,COOP03
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.87 ha / mesurée 2.29 ha,CM-P-00404-2,CM-F-00404,Sangmélima,COOP03
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 2.58 ha / mesurée 5.66 ha,CM-P-00416-3,CM-F-00416,Abong-Mbang,COOP06
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 2.11 ha / mesurée 1.34 ha,CM-P-00464-1,CM-F-00464,Abong-Mbang,COOP06
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.14 ha / mesurée 0.64 ha,CM-P-00496-2,CM-F-00496,Abong-Mbang,COOP06
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00508-1,CM-F-00508,Sangmélima,COOP03
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.99 ha / mesurée 0.15 ha,CM-P-00508-1,CM-F-00508,Sangmélima,COOP03
+majeure,Chevauchement avec la parcelle d'un autre planteur,"71% de recouvrement avec CM-P-00331-2 (CM-F-00331), 0.41 ha",CM-P-00527-1,CM-F-00527,Abong-Mbang,COOP06
+majeure,Chevauchement avec la parcelle d'un autre planteur,"72% de recouvrement avec CM-P-00087-1 (CM-F-00087), 3.62 ha",CM-P-00598-1,CM-F-00598,Sangmélima,COOP03
+majeure,Chevauchement avec la parcelle d'un autre planteur,"70% de recouvrement avec CM-P-00371-2 (CM-F-00371), 4.27 ha",CM-P-00598-3,CM-F-00598,Sangmélima,COOP03
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 27 m,CM-P-00252-2,CM-F-00252,Ebolowa,COOP03
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 22 m,CM-P-00338-1,CM-F-00338,Sangmélima,COOP03
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 16 m,CM-P-00597-1,CM-F-00597,Sangmélima,COOP03
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00457-1,CM-F-00457,Sangmélima,COOP03

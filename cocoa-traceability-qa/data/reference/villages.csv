@@ -1,0 +1,11 @@
+village,region,department,lat,lon,coop_id,provider
+Mbalmayo,Centre,Nyong-et-So'o,3.515,11.501,COOP01,Prestataire A
+Akonolinga,Centre,Nyong-et-Mfoumou,3.767,12.25,COOP01,Prestataire A
+Obala,Centre,Lekié,4.168,11.533,COOP02,Prestataire A
+Bokito,Centre,Mbam-et-Inoubou,4.565,11.12,COOP02,Prestataire A
+Ebolowa,Sud,Mvila,2.9,11.15,COOP03,Prestataire B
+Sangmélima,Sud,Dja-et-Lobo,2.933,11.983,COOP03,Prestataire B
+Kumba,Sud-Ouest,Meme,4.636,9.446,COOP04,Prestataire C
+Mbanga,Littoral,Moungo,4.502,9.567,COOP04,Prestataire C
+Mamfe,Sud-Ouest,Manyu,5.755,9.311,COOP05,Prestataire C
+Abong-Mbang,Est,Haut-Nyong,3.983,13.183,COOP06,Prestataire B

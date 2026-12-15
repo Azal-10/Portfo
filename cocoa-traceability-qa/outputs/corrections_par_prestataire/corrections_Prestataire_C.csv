@@ -1,0 +1,62 @@
+﻿severity,label,detail,entity_id,farmer_id,village,coop_id
+critique,Latitude et longitude inversées,"lu : lat 9.5907, lon 4.4812 (corrigé pour la suite des contrôles)",CM-P-00131-1,CM-F-00131,Mbanga,COOP04
+critique,Latitude et longitude inversées,"lu : lat 9.4125, lon 4.5991 (corrigé pour la suite des contrôles)",CM-P-00402-2,CM-F-00402,Kumba,COOP04
+critique,Latitude et longitude inversées,"lu : lat 9.3539, lon 5.7835 (corrigé pour la suite des contrôles)",CM-P-00414-1,CM-F-00414,Mamfe,COOP05
+critique,Latitude et longitude inversées,"lu : lat 9.4371, lon 4.5919 (corrigé pour la suite des contrôles)",CM-P-00490-1,CM-F-00490,Kumba,COOP04
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 4.59217, lon 9.45934",CM-P-00050-3,CM-F-00050,Kumba,COOP04
+critique,Parcelle cartographiée en double,identique à CM-P-00494-1,CM-P-00054-2,CM-F-00054,Kumba,COOP04
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 5.72184, lon 9.31228",CM-P-00059-1,CM-F-00059,Mamfe,COOP05
+critique,Parcelle cartographiée en double,identique à CM-P-00441-1,CM-P-00073-1,CM-F-00073,Mbanga,COOP04
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 4.67979, lon 9.46946",CM-P-00244-1,CM-F-00244,Kumba,COOP04
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 4.45800, lon 9.58859",CM-P-00291-1,CM-F-00291,Mbanga,COOP04
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,8.65 ha déclarés,CM-P-00380-1,CM-F-00380,Mamfe,COOP05
+critique,Polygone auto-intersecté (invalide),"des côtés se croisent près de lat 4.66573, lon 9.47511",CM-P-00412-2,CM-F-00412,Kumba,COOP04
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,4.34 ha déclarés,CM-P-00423-1,CM-F-00423,Mamfe,COOP05
+critique,Parcelle cartographiée en double,identique à CM-P-00073-1,CM-P-00441-1,CM-F-00441,Mbanga,COOP04
+critique,Parcelle cartographiée en double,identique à CM-P-00054-2,CM-P-00494-1,CM-F-00494,Kumba,COOP04
+critique,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,4.34 ha déclarés,CM-P-00585-1,CM-F-00585,Mamfe,COOP05
+critique,Déforestation détectée après le 31/12/2020,"ALR-MBA-2, détectée le 2022-01-20",CM-P-00018-2,CM-F-00018,Mbanga,COOP04
+critique,Déforestation détectée après le 31/12/2020,"ALR-KUM-1, détectée le 2023-02-06",CM-P-00117-1,CM-F-00117,Kumba,COOP04
+critique,Parcelle dans une aire protégée,Aire protégée fictive 2,CM-P-00146-1,CM-F-00146,Kumba,COOP04
+critique,Parcelle dans une aire protégée,Aire protégée fictive 2,CM-P-00206-3,CM-F-00206,Kumba,COOP04
+critique,Parcelle dans une aire protégée,Aire protégée fictive 2,CM-P-00324-2,CM-F-00324,Kumba,COOP04
+critique,Déforestation détectée après le 31/12/2020,"ALR-KUM-2, détectée le 2023-04-22",CM-P-00324-2,CM-F-00324,Kumba,COOP04
+critique,Déforestation détectée après le 31/12/2020,"ALR-KUM-3, détectée le 2023-02-12",CM-P-00435-2,CM-F-00435,Kumba,COOP04
+critique,Parcelle dans une aire protégée,Aire protégée fictive 2,CM-P-00491-1,CM-F-00491,Kumba,COOP04
+critique,Parcelle dans une aire protégée,Aire protégée fictive 2,CM-P-00526-1,CM-F-00526,Kumba,COOP04
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00148-1,CM-F-00148,Mbanga,COOP04
+majeure,Parcelle trop loin du village déclaré,39.6 km de Kumba,CM-P-00165-1,CM-F-00165,Kumba,COOP04
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00199-2,CM-F-00199,Kumba,COOP04
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00291-2,CM-F-00291,Mbanga,COOP04
+majeure,Moins de 6 décimales (exigence EUDR),3 décimales,CM-P-00535-1,CM-F-00535,Kumba,COOP04
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00032-2,CM-F-00032,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.69 ha / mesurée 0.17 ha,CM-P-00032-2,CM-F-00032,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.30 ha / mesurée 0.69 ha,CM-P-00036-1,CM-F-00036,Kumba,COOP04
+majeure,Chevauchement avec la parcelle d'un autre planteur,"70% de recouvrement avec CM-P-00364-2 (CM-F-00364), 1.59 ha",CM-P-00046-1,CM-F-00046,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.67 ha / mesurée 0.93 ha,CM-P-00059-1,CM-F-00059,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.40 ha / mesurée 0.60 ha,CM-P-00073-3,CM-F-00073,Mbanga,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 10.26 ha / mesurée 4.34 ha,CM-P-00082-1,CM-F-00082,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.33 ha / mesurée 1.03 ha,CM-P-00096-2,CM-F-00096,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.04 ha / mesurée 1.84 ha,CM-P-00148-1,CM-F-00148,Mbanga,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.55 ha / mesurée 1.14 ha,CM-P-00188-2,CM-F-00188,Mbanga,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 2.14 ha / mesurée 3.07 ha,CM-P-00199-2,CM-F-00199,Kumba,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.77 ha / mesurée 0.40 ha,CM-P-00244-1,CM-F-00244,Kumba,COOP04
+majeure,Moins de 4 sommets distincts,3 sommets,CM-P-00282-1,CM-F-00282,Kumba,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.55 ha / mesurée 0.38 ha,CM-P-00282-1,CM-F-00282,Kumba,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.70 ha / mesurée 0.46 ha,CM-P-00291-1,CM-F-00291,Mbanga,COOP04
+majeure,Chevauchement avec la parcelle d'un autre planteur,"70% de recouvrement avec CM-P-00046-1 (CM-F-00046), 1.59 ha",CM-P-00364-2,CM-F-00364,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 1.65 ha / mesurée 0.91 ha,CM-P-00412-2,CM-F-00412,Kumba,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 0.27 ha / mesurée 0.69 ha,CM-P-00434-1,CM-F-00434,Mamfe,COOP05
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 2.66 ha / mesurée 1.51 ha,CM-P-00486-1,CM-F-00486,Kumba,COOP04
+majeure,Surface déclarée ≠ surface mesurée (> 30 %),déclarée 6.49 ha / mesurée 2.90 ha,CM-P-00518-1,CM-F-00518,Kumba,COOP04
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 16 m,CM-P-00050-1,CM-F-00050,Kumba,COOP04
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 20 m,CM-P-00112-1,CM-F-00112,Kumba,COOP04
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 29 m,CM-P-00486-2,CM-F-00486,Kumba,COOP04
+mineure,Précision GPS insuffisante (> 10 m),précision annoncée 18 m,CM-P-00548-1,CM-F-00548,Mamfe,COOP05
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00206-1,CM-F-00206,Kumba,COOP04
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00220-1,CM-F-00220,Mamfe,COOP05
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00283-2,CM-F-00283,Mbanga,COOP04
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00328-1,CM-F-00328,Kumba,COOP04
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00351-1,CM-F-00351,Mamfe,COOP05
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00434-2,CM-F-00434,Mamfe,COOP05
+mineure,Polygone non fermé (corrigé automatiquement),premier ≠ dernier sommet,CM-P-00549-2,CM-F-00549,Kumba,COOP04

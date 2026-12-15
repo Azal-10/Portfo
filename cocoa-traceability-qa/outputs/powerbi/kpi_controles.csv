@@ -1,0 +1,24 @@
+﻿check,label,severity,family,n
+area_mismatch,Surface déclarée ≠ surface mesurée (> 30 %),majeure,Géométrie,28
+missing_fields,Champs obligatoires manquants,majeure,Recensement,15
+duplicate_plot,Parcelle cartographiée en double,critique,Géométrie,14
+overlap_other_farmer,Chevauchement avec la parcelle d'un autre planteur,majeure,Géométrie,12
+unclosed_polygon,Polygone non fermé (corrigé automatiquement),mineure,Géométrie,10
+self_intersection,Polygone auto-intersecté (invalide),critique,Géométrie,10
+duplicate_farmer,Planteur enregistré en double (même pièce d'identité),majeure,Recensement,10
+low_precision,Moins de 6 décimales (exigence EUDR),majeure,Géolocalisation,8
+low_accuracy,Précision GPS insuffisante (> 10 m),mineure,Géolocalisation,8
+implausible_yield,Volume livré incompatible avec la surface (> 1 000 kg/ha),majeure,Volumes & SAP,8
+forest_loss,Déforestation détectée après le 31/12/2020,critique,Risque EUDR,6
+too_few_vertices,Moins de 4 sommets distincts,majeure,Géométrie,6
+large_plot_as_point,Parcelle ≥ 4 ha relevée en point au lieu d'un polygone,critique,Géométrie,6
+protected_area,Parcelle dans une aire protégée,critique,Risque EUDR,6
+invalid_phone,Numéro de téléphone invalide,mineure,Recensement,6
+farmer_without_plot,Planteur sans parcelle cartographiée,majeure,Recensement,5
+swapped_latlon,Latitude et longitude inversées,critique,Géolocalisation,5
+far_from_village,Parcelle trop loin du village déclaré,majeure,Géolocalisation,4
+minor_age,Âge < 18 ans : à vérifier (risque travail des enfants),majeure,Recensement,3
+unknown_farmer,Parcelle rattachée à un planteur inconnu,critique,Recensement,3
+implausible_age,Âge > 100 ans : saisie à vérifier,mineure,Recensement,2
+sap_volume_gap,Écart entre volumes reçus (SAP) et volumes tracés (> 2 %),majeure,Volumes & SAP,2
+sap_vendor_unmapped,Fournisseur SAP sans correspondance traçabilité,critique,Volumes & SAP,1
