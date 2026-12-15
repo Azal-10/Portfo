@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traçabilité cacao et EUDR | Portfolio</title>
+    <meta name="description" content="Pipeline Python de contrôle qualité des données de traçabilité cacao (EUDR) : validation des polygones GPS avec GeoPandas, risque de déforestation, rapprochement SAP et tableau de bord.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .project-detail { padding: 80px 0; }
+        .project-header { margin-bottom: 40px; }
+        .project-header h1 { font-size: 3rem; color: var(--color-primary); margin-bottom: 10px; }
+        .project-meta { color: #666; font-style: italic; margin-bottom: 30px; }
+        .project-content img { width: 100%; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); }
+        .project-content h3 { margin-top: 10px; }
+        .project-content ul { margin: 10px 0 0 20px; }
+        .project-content li { margin-bottom: 6px; }
+        .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; margin: 20px 0 30px; }
+        .kpi { border: 1px solid #e3e6ea; border-radius: 12px; padding: 16px 18px; background: #fff; }
+        .kpi strong { display: block; font-size: 1.8rem; color: var(--color-primary); }
+        .kpi span { color: #666; font-size: .9rem; }
+        .check-table { width: 100%; border-collapse: collapse; margin: 15px 0 30px; font-size: .95rem; }
+        .check-table th, .check-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e3e6ea; vertical-align: top; }
+        .check-table th { color: #555; }
+        .demo-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 35px; }
+        .demo-links .btn-outline { color: var(--color-primary); border-color: var(--color-primary); }
+        .demo-links .btn-outline:hover { background: var(--color-primary); color: #fff; }
+        .back-link { display: inline-block; margin-top: 40px; color: var(--color-primary); font-weight: bold; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AXEL AKONO</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#work">Mes Projets</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-header">
+                <span class="tag-hero">Data Quality · Géospatial · EUDR</span>
+                <h1>Traçabilité cacao : contrôle qualité des données EUDR</h1>
+                <p class="project-meta">Python, pandas, GeoPandas, Shapely, Folium, SQL / SAP (LFA1, MSEG), Power BI (export) · données fictives</p>
+            </div>
+
+            <div class="demo-links">
+                <a href="traceabilite-cacao/tableau_de_bord.html" target="_blank" rel="noopener" class="btn">Voir le tableau de bord &rarr;</a>
+                <a href="traceabilite-cacao/carte_parcelles.html" target="_blank" rel="noopener" class="btn btn-outline">Carte interactive</a>
+                <!-- À réactiver quand le dépôt sera publié :
+                <a href="https://github.com/Azal-10/cocoa-traceability-qa" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github"></i> Code source</a>
+                -->
+            </div>
+
+            <div class="project-content">
+                <img src="traceabilite-cacao/tableau_de_bord_haut.png" alt="Tableau de bord de contrôle qualité des données de traçabilité">
+
+                <h3>Le problème</h3>
+                <p>Avec le règlement européen contre la déforestation (EUDR), chaque lot de cacao vendu en Europe doit
+                    être relié à des parcelles géolocalisées (un point GPS sous 4 ha, un polygone au-delà) et exemptes
+                    de déforestation après le 31 décembre 2020. Sur le terrain, les données arrivent avec des erreurs :
+                    polygones qui se croisent, coordonnées inversées, parcelles en double, surfaces fausses, fiches
+                    incomplètes, volumes achetés que la surface ne peut pas expliquer.</p>
+                <br>
+
+                <h3>Ce que j'ai construit</h3>
+                <p>Un pipeline Python qui reproduit le travail d'un analyste de traçabilité avant une déclaration EUDR,
+                    sur un jeu de données fictif réaliste (Cameroun : 600 planteurs, 919 parcelles, 6 coopératives,
+                    3 prestataires de cartographie) :</p>
+                <ul>
+                    <li>lecture des exports terrain <strong>KoboToolbox / ODK</strong> (champs geopoint et geoshape) ;</li>
+                    <li><strong>24 contrôles</strong> de géolocalisation, de géométrie, de risque EUDR, de recensement, de volumes et de rapprochement SAP ;</li>
+                    <li>un statut par parcelle (conforme, à corriger, à risque) et par planteur (prêt EUDR ou non) ;</li>
+                    <li>des KPI, une carte interactive, un tableau de bord, des listes de corrections par prestataire,
+                        des tables prêtes pour <strong>Power BI</strong> et un GeoJSON des parcelles conformes.</li>
+                </ul>
+                <br>
+
+                <table class="check-table">
+                    <tr><th>Famille</th><th>Exemples de contrôles</th></tr>
+                    <tr><td>Géolocalisation</td><td>latitude/longitude inversées, parcelle à plus de 15 km du village, moins de 6 décimales, précision GPS insuffisante</td></tr>
+                    <tr><td>Géométrie</td><td>polygone auto-intersecté, parcelle ≥ 4 ha relevée en point, surface déclarée ≠ mesurée, chevauchement entre planteurs, doublons</td></tr>
+                    <tr><td>Risque EUDR</td><td>parcelle dans une aire protégée ou sur une zone déboisée après 2020</td></tr>
+                    <tr><td>Recensement</td><td>champs manquants, doublons de pièce d'identité, âge &lt; 18 ans à vérifier, planteurs sans parcelle</td></tr>
+                    <tr><td>Volumes &amp; SAP</td><td>rendement &gt; 1 000 kg/ha, fournisseur SAP non rattaché, écart entre entrées de marchandises SAP et volumes tracés</td></tr>
+                </table>
+
+                <img src="traceabilite-cacao/exemples_anomalies.png" alt="Exemples d'anomalies géométriques et de risque EUDR">
+
+                <h3>Résultats</h3>
+                <div class="kpi-grid">
+                    <div class="kpi"><strong>142 / 142</strong><span>erreurs injectées détectées, 0 faux positif</span></div>
+                    <div class="kpi"><strong>67 %</strong><span>du volume reçu prêt pour la déclaration EUDR</span></div>
+                    <div class="kpi"><strong>2,3×</strong><span>plus d'anomalies chez le prestataire C que chez les autres</span></div>
+                    <div class="kpi"><strong>96,8 t</strong><span>reçues dans SAP sans origine tracée</span></div>
+                </div>
+                <ul>
+                    <li><strong>Fiabilité mesurée :</strong> le générateur injecte 142 erreurs de 23 types et garde la
+                        liste en « vérité terrain » ; un test automatique vérifie qu'elles sont toutes détectées, sans
+                        signaler d'entité saine.</li>
+                    <li><strong>Rapprochement SAP :</strong> une coopérative reçoit 12 % de volume de plus qu'elle n'en
+                        trace, et un négociant n'est rattaché à aucune coopérative du référentiel.</li>
+                    <li><strong>Pilotage terrain :</strong> le tableau de bord montre où concentrer la formation des
+                        enquêteurs, et chaque prestataire reçoit sa liste de corrections.</li>
+                </ul>
+                <br>
+
+                <img src="traceabilite-cacao/carte_kumba.png" alt="Carte des parcelles autour de Kumba par statut">
+
+                <h3>Ce que j'en retiens</h3>
+                <p>Mesurer la détection sur des erreurs connues a révélé deux défauts que je n'aurais pas vus autrement,
+                    dont un calcul de rendement qui se repliait sur la surface déclarée… précisément quand celle-ci était
+                    fausse. Sur des données réelles, les étapes suivantes seraient les limites administratives
+                    officielles, les aires protégées WDPA, les alertes de déforestation Global Forest Watch et une
+                    extraction SAP directe.</p>
+            </div>
+
+            <div class="project-links">
+                <a href="https://www.linkedin.com/in/axel-akono" class="btn-rounded"><i class="fab fa-linkedin"></i>
+                    LinkedIn</a>
+            </div>
+
+            <a href="index.html#work" class="back-link">&larr; Retour aux projets</a>
+        </div>
+    </section>
+
+    <footer style="background-color: #52759c; color: #fff; padding: 40px; text-align: center;">
+        <p>&copy; Akono Zengue Lauren Axel | 2026 Data Analyst & Data Scientist. Tous droits réservés.</p>
+    </footer>
+</body>
+
+</html>

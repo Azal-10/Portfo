@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traçabilité cacao · contrôle qualité EUDR</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666666;
+ --grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--series-1:#257de0;--track:#f1f3f6}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;
+ --page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;
+ --border:rgba(255,255,255,.10);--series-1:#338ced;--track:#232323}}
+*{box-sizing:border-box}
+body{margin:0}
+.viz-root{background:var(--page);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
+ min-height:100vh;padding:28px clamp(14px,4vw,48px) 40px}
+h1{font-size:24px;margin:0 0 4px;font-weight:650}
+.sub{color:var(--text-secondary);margin:0 0 22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
+.c12{grid-column:span 12}.c8{grid-column:span 8}.c6{grid-column:span 6}.c4{grid-column:span 4}
+@media (max-width:980px){.c8,.c6,.c4{grid-column:span 12}}
+h2{font-size:15px;margin:0 0 2px;font-weight:650}
+.note{color:var(--text-secondary);font-size:12.5px;margin:0 0 14px}
+.hero{font-size:56px;font-weight:650;line-height:1.05;margin:6px 0 6px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:700px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.tl{font-size:12.5px;color:var(--text-secondary)}.tv{font-size:24px;font-weight:650;margin:2px 0}
+.ts{font-size:11.5px;color:var(--text-secondary)}
+.tbar{display:flex;gap:2px;height:28px;margin:10px 0 8px}
+.tseg{border-radius:4px;display:flex;align-items:center;padding-left:8px;font-size:12px;font-weight:600;white-space:nowrap;overflow:visible}
+.lg{display:inline-flex;align-items:center;gap:6px;margin-right:14px;font-size:12.5px;color:var(--text-secondary)}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px}
+.hrow{display:grid;grid-template-columns:minmax(120px,34%) 1fr auto;align-items:center;gap:10px;padding:5px 0}
+.hlabel{font-size:12.5px;color:var(--text-primary);overflow:hidden;text-overflow:ellipsis}
+.htrack{position:relative;display:flex;align-items:center;gap:8px;grid-column:span 2;border-left:1px solid var(--axis);min-height:22px}
+.hbar{height:16px;max-height:24px;background:var(--series-1);border-radius:0 4px 4px 0}
+.hval{font-size:12.5px;color:var(--text-primary);font-variant-numeric:tabular-nums}
+.stack{display:flex;gap:2px;height:16px}
+.stack .seg:first-child{border-radius:0}.stack .seg:last-child{border-radius:0 4px 4px 0}
+.sval{font-size:12.5px;color:var(--text-secondary);font-variant-numeric:tabular-nums;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;color:var(--text-secondary);font-weight:600;border-bottom:1px solid var(--axis);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.flag td:first-child{font-weight:650}
+iframe{width:100%;height:560px;border:0;border-radius:10px}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);
+ box-shadow:0 4px 14px rgba(0,0,0,.15);border-radius:8px;padding:7px 10px;font-size:12.5px;max-width:340px;display:none;z-index:10}
+[data-tip]{cursor:default}
+.hrow[data-tip]:hover .hbar,.seg:hover,.tseg:hover{filter:brightness(1.1)}
+footer{color:var(--text-secondary);font-size:12.5px;margin-top:20px}
+a{color:var(--series-1)}
+</style></head>
+<body><div class="viz-root">
+<h1>Traçabilité cacao · contrôle qualité des données EUDR</h1>
+<p class="sub">Données entièrement fictives · Cameroun, campagne 2025/2026 · 600 planteurs, 919 parcelles,
+6 coopératives, 3 prestataires de cartographie · 178 anomalies détectées</p>
+<div class="grid">
+ <div class="card c4"><h2>Volume prêt pour la déclaration EUDR</h2>
+  <div class="hero">67 %</div><p class="note">648,7 t sur 973,9 t reçues dans SAP proviennent de planteurs dont toutes les parcelles sont conformes</p></div>
+ <div class="card c8"><div class="tiles"><div class="tile"><div class="tl">Couverture cartographique</div><div class="tv">99 %</div><div class="ts">planteurs ayant au moins une parcelle relevée</div></div><div class="tile"><div class="tl">Polygones valides au 1er passage</div><div class="tv">93 %</div><div class="ts">sans erreur de géométrie ni de GPS</div></div><div class="tile"><div class="tl">Complétude du recensement</div><div class="tv">98 %</div><div class="ts">fiches sans champ obligatoire manquant</div></div><div class="tile"><div class="tl">Planteurs prêts EUDR</div><div class="tv">80 %</div><div class="ts">sur 600 planteurs recensés</div></div><div class="tile"><div class="tl">Volume bloqué (risque EUDR)</div><div class="tv">16,0 t</div><div class="ts">parcelles en aire protégée ou déboisées</div></div><div class="tile"><div class="tl">Volume reçu non tracé</div><div class="tv">96,8 t</div><div class="ts">écart SAP / traçabilité</div></div></div></div>
+
+ <div class="card c12"><h2>Statut des parcelles</h2>
+  <p class="note">Conforme : aucune anomalie bloquante · À corriger : erreur de données à reprendre sur le terrain ·
+  À risque : chevauche une aire protégée ou une zone déboisée après le 31/12/2020</p>
+  <div class="tbar" role="img" aria-label="Répartition des parcelles par statut"><div class="tseg" style="flex:835;background:#0aac23;color:#ffffff" data-tip="✓ Conforme : 835 parcelles (91 %)">91 %</div><div class="tseg" style="flex:73;background:#fbb315;color:#0b0b0b" data-tip="! À corriger : 73 parcelles (8 %)">8 %</div><div class="tseg" style="flex:11;background:#dc3c3d;color:#ffffff" data-tip="✕ À risque : 11 parcelles (1 %)"></div></div><div><span class="lg"><i style="background:#0aac23"></i>✓ Conforme (835)</span><span class="lg"><i style="background:#fbb315"></i>! À corriger (73)</span><span class="lg"><i style="background:#dc3c3d"></i>✕ À risque (11)</span></div></div>
+
+ <div class="card c6"><h2>Anomalies bloquantes pour 100 parcelles, par prestataire</h2>
+  <p class="note">Prestataire C a 2,3 fois plus d'anomalies que Prestataire B : c'est là qu'il faut cibler la formation des enquêteurs.</p>
+  <div class="hrow" data-tip="Prestataire C : 19,8 anomalies bloquantes pour 100 parcelles · 252 parcelles · 84 % conformes · problème principal : Surface déclarée ≠ surface mesurée (&gt; 30 %)">
+          <div class="hlabel">Prestataire C</div>
+          <div class="htrack"><div class="hbar" style="width:100.0%"></div><span class="hval">19,8</span></div>
+        </div><div class="hrow" data-tip="Prestataire B : 8,8 anomalies bloquantes pour 100 parcelles · 297 parcelles · 92 % conformes · problème principal : Surface déclarée ≠ surface mesurée (&gt; 30 %)">
+          <div class="hlabel">Prestataire B</div>
+          <div class="htrack"><div class="hbar" style="width:44.1%"></div><span class="hval">8,8</span></div>
+        </div><div class="hrow" data-tip="Prestataire A : 8,6 anomalies bloquantes pour 100 parcelles · 370 parcelles · 95 % conformes · problème principal : Parcelle cartographiée en double">
+          <div class="hlabel">Prestataire A</div>
+          <div class="htrack"><div class="hbar" style="width:43.6%"></div><span class="hval">8,6</span></div>
+        </div>
+  <table style="margin-top:12px"><tr><th>Prestataire</th><th class=n>Parcelles</th><th class=n>Conformes</th>
+  <th class=n>Pour 100</th><th>Problème principal</th></tr><tr><td>Prestataire C</td><td class=n>252</td><td class=n>84 %</td><td class=n>19,8</td><td>Surface déclarée ≠ surface mesurée (&gt; 30 %)</td></tr><tr><td>Prestataire B</td><td class=n>297</td><td class=n>92 %</td><td class=n>8,8</td><td>Surface déclarée ≠ surface mesurée (&gt; 30 %)</td></tr><tr><td>Prestataire A</td><td class=n>370</td><td class=n>95 %</td><td class=n>8,6</td><td>Parcelle cartographiée en double</td></tr></table></div>
+
+ <div class="card c6"><h2>Statut des planteurs par coopérative</h2>
+  <p class="note">Part des planteurs dont toutes les parcelles et la fiche de recensement sont conformes.</p>
+  <div class="hrow"><div class="hlabel">COOP01</div>
+          <div class="stack"><div class="seg" style="flex:115;background:#0aac23" data-tip="COOP01 · ✓ Prêt EUDR : 115 planteurs (86 %)"></div><div class="seg" style="flex:17;background:#fbb315" data-tip="COOP01 · ! À corriger : 17 planteurs (13 %)"></div><div class="seg" style="flex:1;background:#dc3c3d" data-tip="COOP01 · ✕ Bloqué (risque EUDR) : 1 planteurs (1 %)"></div></div><span class="sval">86 % prêts</span></div><div class="hrow"><div class="hlabel">COOP03</div>
+          <div class="stack"><div class="seg" style="flex:116;background:#0aac23" data-tip="COOP03 · ✓ Prêt EUDR : 116 planteurs (85 %)"></div><div class="seg" style="flex:21;background:#fbb315" data-tip="COOP03 · ! À corriger : 21 planteurs (15 %)"></div></div><span class="sval">85 % prêts</span></div><div class="hrow"><div class="hlabel">COOP02</div>
+          <div class="stack"><div class="seg" style="flex:92;background:#0aac23" data-tip="COOP02 · ✓ Prêt EUDR : 92 planteurs (81 %)"></div><div class="seg" style="flex:19;background:#fbb315" data-tip="COOP02 · ! À corriger : 19 planteurs (17 %)"></div><div class="seg" style="flex:2;background:#dc3c3d" data-tip="COOP02 · ✕ Bloqué (risque EUDR) : 2 planteurs (2 %)"></div></div><span class="sval">81 % prêts</span></div><div class="hrow"><div class="hlabel">COOP06</div>
+          <div class="stack"><div class="seg" style="flex:43;background:#0aac23" data-tip="COOP06 · ✓ Prêt EUDR : 43 planteurs (81 %)"></div><div class="seg" style="flex:10;background:#fbb315" data-tip="COOP06 · ! À corriger : 10 planteurs (19 %)"></div></div><span class="sval">81 % prêts</span></div><div class="hrow"><div class="hlabel">COOP04</div>
+          <div class="stack"><div class="seg" style="flex:92;background:#0aac23" data-tip="COOP04 · ✓ Prêt EUDR : 92 planteurs (74 %)"></div><div class="seg" style="flex:25;background:#fbb315" data-tip="COOP04 · ! À corriger : 25 planteurs (20 %)"></div><div class="seg" style="flex:8;background:#dc3c3d" data-tip="COOP04 · ✕ Bloqué (risque EUDR) : 8 planteurs (6 %)"></div></div><span class="sval">74 % prêts</span></div><div class="hrow"><div class="hlabel">COOP05</div>
+          <div class="stack"><div class="seg" style="flex:24;background:#0aac23" data-tip="COOP05 · ✓ Prêt EUDR : 24 planteurs (62 %)"></div><div class="seg" style="flex:15;background:#fbb315" data-tip="COOP05 · ! À corriger : 15 planteurs (38 %)"></div></div><span class="sval">62 % prêts</span></div><div style="margin-top:10px"><span class="lg"><i style="background:#0aac23"></i>✓ Prêt EUDR</span><span class="lg"><i style="background:#fbb315"></i>! À corriger</span><span class="lg"><i style="background:#dc3c3d"></i>✕ Bloqué (risque EUDR)</span></div></div>
+
+ <div class="card c6"><h2>Les 10 contrôles les plus fréquents</h2><p class="note">Nombre d'anomalies par type.</p>
+  <div class="hrow" data-tip="Surface déclarée ≠ surface mesurée (&gt; 30 %) : 28 anomalies · gravité majeure · Géométrie">
+          <div class="hlabel">Surface déclarée ≠ surface mesurée (&gt; 30 %)</div>
+          <div class="htrack"><div class="hbar" style="width:100.0%"></div><span class="hval">28</span></div>
+        </div><div class="hrow" data-tip="Champs obligatoires manquants : 15 anomalies · gravité majeure · Recensement">
+          <div class="hlabel">Champs obligatoires manquants</div>
+          <div class="htrack"><div class="hbar" style="width:53.6%"></div><span class="hval">15</span></div>
+        </div><div class="hrow" data-tip="Parcelle cartographiée en double : 14 anomalies · gravité critique · Géométrie">
+          <div class="hlabel">Parcelle cartographiée en double</div>
+          <div class="htrack"><div class="hbar" style="width:50.0%"></div><span class="hval">14</span></div>
+        </div><div class="hrow" data-tip="Chevauchement avec la parcelle d&#x27;un autre planteur : 12 anomalies · gravité majeure · Géométrie">
+          <div class="hlabel">Chevauchement avec la parcelle d&#x27;un autre planteur</div>
+          <div class="htrack"><div class="hbar" style="width:42.9%"></div><span class="hval">12</span></div>
+        </div><div class="hrow" data-tip="Polygone non fermé (corrigé automatiquement) : 10 anomalies · gravité mineure · Géométrie">
+          <div class="hlabel">Polygone non fermé (corrigé automatiquement)</div>
+          <div class="htrack"><div class="hbar" style="width:35.7%"></div><span class="hval">10</span></div>
+        </div><div class="hrow" data-tip="Polygone auto-intersecté (invalide) : 10 anomalies · gravité critique · Géométrie">
+          <div class="hlabel">Polygone auto-intersecté (invalide)</div>
+          <div class="htrack"><div class="hbar" style="width:35.7%"></div><span class="hval">10</span></div>
+        </div><div class="hrow" data-tip="Planteur enregistré en double (même pièce d&#x27;identité) : 10 anomalies · gravité majeure · Recensement">
+          <div class="hlabel">Planteur enregistré en double (même pièce d&#x27;identité)</div>
+          <div class="htrack"><div class="hbar" style="width:35.7%"></div><span class="hval">10</span></div>
+        </div><div class="hrow" data-tip="Moins de 6 décimales (exigence EUDR) : 8 anomalies · gravité majeure · Géolocalisation">
+          <div class="hlabel">Moins de 6 décimales (exigence EUDR)</div>
+          <div class="htrack"><div class="hbar" style="width:28.6%"></div><span class="hval">8</span></div>
+        </div><div class="hrow" data-tip="Précision GPS insuffisante (&gt; 10 m) : 8 anomalies · gravité mineure · Géolocalisation">
+          <div class="hlabel">Précision GPS insuffisante (&gt; 10 m)</div>
+          <div class="htrack"><div class="hbar" style="width:28.6%"></div><span class="hval">8</span></div>
+        </div><div class="hrow" data-tip="Volume livré incompatible avec la surface (&gt; 1 000 kg/ha) : 8 anomalies · gravité majeure · Volumes &amp; SAP">
+          <div class="hlabel">Volume livré incompatible avec la surface (&gt; 1 000 kg/ha)</div>
+          <div class="htrack"><div class="hbar" style="width:28.6%"></div><span class="hval">8</span></div>
+        </div></div>
+
+ <div class="card c6"><h2>Rapprochement SAP (entrées de marchandises) / traçabilité</h2>
+  <p class="note">Tonnes reçues (MSEG, mouvement 101) comparées aux livraisons tracées, par coopérative (code SORTL de LFA1).
+  Tolérance : ±2 %.</p>
+  <table><tr><th>Coopérative</th><th class=n>Reçu SAP (t)</th><th class=n>Tracé (t)</th><th class=n>Écart (t)</th>
+  <th class=n>Écart</th><th>Diagnostic</th></tr><tr class='flag'><td>NON RATTACHÉ</td><td class=n>76,9</td><td class=n>0,0</td><td class=n>76,9</td><td class=n>—</td><td>✕ fournisseur non rattaché</td></tr><tr class='flag'><td>COOP04</td><td class=n>185,0</td><td class=n>165,1</td><td class=n>19,8</td><td class=n>12,0 %</td><td>! écart à expliquer</td></tr><tr class='flag'><td>COOP06</td><td class=n>60,7</td><td class=n>65,2</td><td class=n>-4,6</td><td class=n>-7,0 %</td><td>! écart à expliquer</td></tr><tr class=''><td>COOP01</td><td class=n>204,9</td><td class=n>204,9</td><td class=n>-0,1</td><td class=n>0,0 %</td><td>✓ cohérent</td></tr><tr class=''><td>COOP05</td><td class=n>62,4</td><td class=n>62,4</td><td class=n>0,0</td><td class=n>0,0 %</td><td>✓ cohérent</td></tr><tr class=''><td>COOP02</td><td class=n>171,8</td><td class=n>171,7</td><td class=n>0,0</td><td class=n>0,0 %</td><td>✓ cohérent</td></tr><tr class=''><td>COOP03</td><td class=n>212,4</td><td class=n>212,3</td><td class=n>0,0</td><td class=n>0,0 %</td><td>✓ cohérent</td></tr></table></div>
+
+ <div class="card c12"><h2>Carte des parcelles</h2>
+  <p class="note">Survolez une parcelle pour voir ses anomalies. Couches activables : statuts, aires protégées, alertes, satellite.</p>
+  <iframe src="carte_parcelles.html" title="Carte interactive des parcelles"></iframe></div>
+
+ <div class="card c12"><h2>Anomalies critiques à traiter en priorité</h2>
+  <p class="note">Extrait ; la liste complète et les listes de corrections par prestataire sont exportées en CSV.</p>
+  <table><tr><th>Contrôle</th><th>Entité</th><th>Détail</th><th>Prestataire</th></tr><tr><td>✕ Latitude et longitude inversées</td><td>CM-P-00131-1</td><td>lu : lat 9.5907, lon 4.4812 (corrigé pour la suite des contrôles)</td><td>Prestataire C</td></tr><tr><td>✕ Latitude et longitude inversées</td><td>CM-P-00306-1</td><td>lu : lat 11.1427, lon 4.5596 (corrigé pour la suite des contrôles)</td><td>Prestataire A</td></tr><tr><td>✕ Latitude et longitude inversées</td><td>CM-P-00402-2</td><td>lu : lat 9.4125, lon 4.5991 (corrigé pour la suite des contrôles)</td><td>Prestataire C</td></tr><tr><td>✕ Latitude et longitude inversées</td><td>CM-P-00414-1</td><td>lu : lat 9.3539, lon 5.7835 (corrigé pour la suite des contrôles)</td><td>Prestataire C</td></tr><tr><td>✕ Latitude et longitude inversées</td><td>CM-P-00490-1</td><td>lu : lat 9.4371, lon 4.5919 (corrigé pour la suite des contrôles)</td><td>Prestataire C</td></tr><tr><td>✕ Polygone auto-intersecté (invalide)</td><td>CM-P-00050-3</td><td>des côtés se croisent près de lat 4.59217, lon 9.45934</td><td>Prestataire C</td></tr><tr><td>✕ Parcelle cartographiée en double</td><td>CM-P-00053-1</td><td>identique à CM-P-90002-1</td><td>Prestataire A</td></tr><tr><td>✕ Parcelle cartographiée en double</td><td>CM-P-00054-2</td><td>identique à CM-P-00494-1</td><td>Prestataire C</td></tr><tr><td>✕ Polygone auto-intersecté (invalide)</td><td>CM-P-00059-1</td><td>des côtés se croisent près de lat 5.72184, lon 9.31228</td><td>Prestataire C</td></tr><tr><td>✕ Parcelle cartographiée en double</td><td>CM-P-00065-2</td><td>identique à CM-P-90001-1</td><td>Prestataire A</td></tr><tr><td>✕ Parcelle cartographiée en double</td><td>CM-P-00073-1</td><td>identique à CM-P-00441-1</td><td>Prestataire C</td></tr><tr><td>✕ Parcelle cartographiée en double</td><td>CM-P-00118-1</td><td>identique à CM-P-90000-1</td><td>Prestataire A</td></tr><tr><td>✕ Parcelle ≥ 4 ha relevée en point au lieu d&#x27;un polygone</td><td>CM-P-00152-1</td><td>6.80 ha déclarés</td><td>Prestataire B</td></tr><tr><td>✕ Polygone auto-intersecté (invalide)</td><td>CM-P-00183-1</td><td>des côtés se croisent près de lat 3.56500, lon 11.51200</td><td>Prestataire A</td></tr></table></div>
+</div>
+<footer>Fiabilité des contrôles mesurée sur des erreurs injectées volontairement : 142 détectées sur 142, aucun
+faux positif. Projet de démonstration : Akono Zengue Lauren Axel · Python (pandas, GeoPandas, Shapely), Folium.</footer>
+<div class="tip" id="tip"></div>
+</div>
+<script>
+const tip=document.getElementById('tip');
+document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');
+ if(!t){tip.style.display='none';return}
+ tip.textContent=t.dataset.tip;tip.style.display='block';
+ const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=Math.min(e.clientY+14,innerHeight-tip.offsetHeight-8);
+ tip.style.left=x+'px';tip.style.top=y+'px';});
+</script>
+</body></html>
